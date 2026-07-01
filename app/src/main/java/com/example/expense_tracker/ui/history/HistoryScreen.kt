@@ -72,6 +72,7 @@ fun HistoryScreen(
                 state.months.isEmpty() -> Text(
                     text = "No history yet.\nCompleted months will appear here.",
                     textAlign = TextAlign.Center,
+                    color = MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.align(Alignment.Center).padding(24.dp),
                 )
 
@@ -94,6 +95,7 @@ private fun MonthCard(month: MonthlySummary, currency: Currency) {
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.55f),
+            contentColor = MaterialTheme.colorScheme.onSurface,
         ),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
